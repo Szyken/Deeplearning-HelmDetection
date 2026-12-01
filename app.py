@@ -22,6 +22,12 @@ WARNA_KELAS = {
 }
 
 conf_threshold = st.sidebar.slider("Confidence Threshold", 0.10, 0.90, 0.45, 0.05)
+st.sidebar.caption(
+    "**Confidence Threshold** adalah batas minimal tingkat keyakinan model untuk menampilkan kotak deteksi. "
+    "Nilai lebih rendah membuat deteksi lebih sensitif (mudah menangkap objek jauh/redup, namun rentan salah tebak), "
+    "sedangkan nilai lebih tinggi membuat deteksi lebih ketat dan selektif."
+)
+
 mode = st.sidebar.radio("Pilih Mode Input", ["Live Webcam (Real-Time)", "Upload Gambar"])
 
 def gambar_deteksi(img_bgr, conf):
