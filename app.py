@@ -16,8 +16,8 @@ def load_model():
 model = load_model()
 
 WARNA_KELAS = {
-    0: (0, 0, 255),   # Merah (nohelmet)
-    1: (0, 255, 0)    # Hijau (helmet)
+    1: (0, 0, 255),   # Merah (nohelmet)
+    0: (0, 255, 0)    # Hijau (helmet)
 }
 
 conf_threshold = st.sidebar.slider("Confidence Threshold", 0.10, 0.90, 0.45, 0.05)
